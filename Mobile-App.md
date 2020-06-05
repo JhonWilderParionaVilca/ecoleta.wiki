@@ -26,7 +26,7 @@ $ expo init <nameProyect>
 # te permite seleccionar un template en este caso usaremos black typescript
 ```
 
-***para resolver los warning que lanza expo unicamente ejecutar expo install y el nombre de los paquetes que te sugiere**
+***para resolver los warning que lanza expo unicamente ejecutar expo install y el nombre de los paquetes que te sugiere***
 
 ***Cuando se instala paquetes nuevos siempre reiniciar el server***
 
