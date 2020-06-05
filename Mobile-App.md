@@ -33,5 +33,7 @@ $ expo install expo-font @expo-google-fonts/ubuntu @expo-google-fonts/roboto
 $ yarn add @react-navigation/native
 $ expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context @react-native-community/masked-view
 $ yarn add react-native-reanimated react-native-gesture-handler react-native-screens react-native-safe-area-context @react-native-community/masked-view
-$ yarn add @react-navigation/native
+
+#realizar navegacion mediante botones para regresar a una pagina anterior
+$ yarn add @react-navigation/stack
 ```
