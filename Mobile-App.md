@@ -1,4 +1,14 @@
-# Expo CLI
+# React native
+
+- Yoga convierte el ccs de la web a estilos nativos de mobile
+- Por defecto todos los elementos tienen display flex(flexbox)
+- Las imagenes se deben de usar en en @1x y @2x por la densidad de pixeles de los dispositivos móviles
+
+***Tener cuidado con las dependencias ya que si se cambian aveces se rompe la aplicación***
+
+
+
+## Expo CLI
 
 [Problemas comunes en expo](https://github.com/Rocketseat/expo-common-issues)
 
@@ -15,6 +25,8 @@ export PATH=$HOME/.yarn/bin:$PATH
 $ expo init <nameProyect>
 # te permite seleccionar un template en este caso usaremos black typescript
 ```
+
+***para resolver los warning que lanza expo unicamente ejecutar expo install y el nombre de los paquetes que te sugiere**
 
 ## Google fonts
 
@@ -36,4 +48,18 @@ $ yarn add react-native-reanimated react-native-gesture-handler react-native-scr
 
 #realizar navegacion mediante botones para regresar a una pagina anterior
 $ yarn add @react-navigation/stack
+```
+
+## Iconos
+
+Por defecto expo tiene iconos en el paquete
+
+```typescript
+import { Feather as Icon } from "@expo/vector-icons";
+```
+
+## Mapas
+
+```bash
+$ expo install react-native-maps
 ```
