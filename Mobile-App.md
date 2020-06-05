@@ -64,6 +64,7 @@ import { Feather as Icon } from "@expo/vector-icons";
 
 ```bash
 $ expo install react-native-maps
+$ expo install expo-constants
 ```
 
 ## SVG
