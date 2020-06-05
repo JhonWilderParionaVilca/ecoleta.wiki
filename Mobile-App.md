@@ -14,5 +14,12 @@ export PATH=$HOME/.yarn/bin:$PATH
 # Crear un nuevo proyecto
 $ expo init <nameProyect>
 # te permite seleccionar un template en este caso usaremos black typescript
+```
 
+## Google fonts
+
+[Expo con google fonts](https://github.com/expo/google-fonts)
+
+```bash
+$ expo install expo-font @expo-google-fonts/ubuntu @expo-google-fonts/roboto
 ```
