@@ -23,3 +23,15 @@ $ expo init <nameProyect>
 ```bash
 $ expo install expo-font @expo-google-fonts/ubuntu @expo-google-fonts/roboto
 ```
+
+## React navigation
+
+[react navigation](https://reactnavigation.org/docs/getting-started)
+[react navigation stack](https://reactnavigation.org/docs/stack-navigator/)
+
+```bash
+$ yarn add @react-navigation/native
+$ expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context @react-native-community/masked-view
+$ yarn add react-native-reanimated react-native-gesture-handler react-native-screens react-native-safe-area-context @react-native-community/masked-view
+$ npm install @react-navigation/stack
+```
