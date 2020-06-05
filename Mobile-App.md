@@ -65,3 +65,11 @@ import { Feather as Icon } from "@expo/vector-icons";
 ```bash
 $ expo install react-native-maps
 ```
+
+## SVG
+
+React native no entiende svg por ello se debe de instalar otra libreria
+
+```bash
+$ expo install react-native-svg
+```
