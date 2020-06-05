@@ -1,5 +1,7 @@
 # Expo CLI
 
+[Problemas comunes en expo](https://github.com/Rocketseat/expo-common-issues)
+
 ```bash
 # instalar CLI
 $ yarn global add expo-cli
