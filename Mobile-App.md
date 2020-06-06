@@ -82,3 +82,11 @@ $ expo install react-native-svg
 ```bash
 $ yarn add axios
 ```
+
+## Email
+
+[Expo mail composer](https://docs.expo.io/versions/latest/sdk/mail-composer/)
+
+```bash
+$ expo install expo-mail-composer
+```
