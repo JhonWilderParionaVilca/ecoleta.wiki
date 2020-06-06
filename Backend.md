@@ -13,4 +13,5 @@ $ yarn add -D @types/multer
 
 ```bash
 $ yarn add celebrate
+$ yarn add -D @types/hapi__joi
 ```
